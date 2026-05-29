@@ -1,5 +1,8 @@
 # rwe-omop-pipeline
 
+[![ci](https://github.com/chiply/rwe-omop-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/chiply/rwe-omop-pipeline/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 A reproducible **Real-World-Data pipeline** that takes synthetic electronic health
 records, models them into the **OMOP Common Data Model** with dbt, checks their quality
 with the OHDSI DataQualityDashboard rules, orchestrates the whole thing with **Dagster**,
