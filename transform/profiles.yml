@@ -1,0 +1,28 @@
+# dbt connection profiles for the OMOP ETL.
+#
+# DuckDB is the default target: free, file-based, runs anywhere (incl. CI), and
+# is wire-compatible with the rest of the pipeline. The `snowflake` target shows
+# how the *same* dbt project points at a warehouse in a real deployment -- see
+# the "Running on Snowflake" section of the repo README. The Snowflake target is
+# documented-but-not-exercised here (no live account required to run this repo).
+synthea_omop_etl:
+  target: "{{ env_var('DBT_TARGET', 'duckdb') }}"
+  outputs:
+    duckdb:
+      type: duckdb
+      # Single DuckDB file at the repo root; overridable for CI / scratch runs.
+      path: "{{ env_var('OMOP_DUCKDB_PATH', 'synthea_omop_etl.duckdb') }}"
+      schema: dbt_synthea_dev
+      threads: 4
+
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      # Prefer key-pair or SSO in production; password shown for brevity.
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', '') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'TRANSFORMER') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'TRANSFORMING') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'OMOP') }}"
+      schema: "{{ env_var('SNOWFLAKE_SCHEMA', 'DBT_SYNTHEA_DEV') }}"
+      threads: 8

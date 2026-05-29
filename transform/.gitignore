@@ -10,6 +10,7 @@ data/
 .Rhistory
 *.duckdb
 .dbt/
-profiles.yml
+# profiles.yml IS committed in this repo: it is secret-free (DuckDB default,
+# Snowflake credentials supplied via env_var), so the pipeline runs in CI.
 .vscode/mcp.json
 .cursor/mcp.json
