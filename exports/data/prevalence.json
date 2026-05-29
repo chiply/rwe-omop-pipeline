@@ -1,0 +1,14 @@
+[
+  {
+    "cancer_subtype": "NSCLC",
+    "n_patients": 173,
+    "population": 22841,
+    "per_100k": 757.4
+  },
+  {
+    "cancer_subtype": "SCLC",
+    "n_patients": 32,
+    "population": 22841,
+    "per_100k": 140.1
+  }
+]

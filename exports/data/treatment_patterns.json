@@ -1,0 +1,14 @@
+[
+  {
+    "cancer_subtype": "NSCLC",
+    "regimen": "Cisplatin + Paclitaxel",
+    "n": 173,
+    "median_duration_days": 1274.0
+  },
+  {
+    "cancer_subtype": "SCLC",
+    "regimen": "Cisplatin + Etoposide",
+    "n": 32,
+    "median_duration_days": 1185.0
+  }
+]

@@ -1,0 +1,6 @@
+snomed_code,description,subtype,is_confirmed
+254637007,Non-small cell lung cancer (disorder),NSCLC,true
+424132000,Non-small cell carcinoma of lung TNM stage 1 (disorder),NSCLC,true
+254632001,Small cell carcinoma of lung (disorder),SCLC,true
+67811000119102,Primary small cell malignant neoplasm of lung TNM stage 1 (disorder),SCLC,true
+162573006,Suspected lung cancer (situation),SUSPECTED,false

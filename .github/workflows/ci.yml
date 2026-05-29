@@ -1,0 +1,66 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    env:
+      DBT_TARGET: duckdb
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up JDK 17 (for Synthea)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install dependencies
+        run: uv sync --extra dev
+
+      - name: dbt deps
+        working-directory: transform
+        run: uv run dbt deps --profiles-dir .
+
+      # --- The reproducible core: OMOP ETL + DQD data-quality suite on the bundled
+      #     27-patient sample + vocabulary subset (no network needed). ---
+      - name: Build OMOP CDM from sample
+        working-directory: transform
+        run: |
+          uv run dbt seed --profiles-dir .
+          uv run dbt run --profiles-dir . --exclude path:models/rwe
+
+      - name: Data-quality test suite (OHDSI DQD checks)
+        working-directory: transform
+        run: uv run dbt test --profiles-dir . --exclude path:models/rwe
+
+      - name: Data-quality summary gate
+        run: uv run python -c "from rwe.dq import summarize; import json; s=summarize(); print(json.dumps(s['totals'])); assert s['pass_rate']==1.0"
+
+      # --- The RWE analytics half: generate a small synthetic population and run the
+      #     oncology cohort / line-of-therapy / survival marts + exports end to end. ---
+      - name: Generate a small Synthea population
+        run: bash synthea/run_synthea.sh 8000 1
+
+      - name: Load + build RWE marts
+        run: |
+          uv run python -m rwe.load_raw
+          cd transform && uv run dbt run --profiles-dir . --select path:models/rwe
+
+      - name: Structuring baseline (LLM arm skipped without a key)
+        run: uv run python -m structuring.evaluate
+
+      - name: Aggregate exports
+        run: uv run python -m rwe.export
+
+      - name: Unit + smoke tests
+        run: uv run pytest -q

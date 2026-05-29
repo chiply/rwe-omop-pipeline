@@ -1,0 +1,55 @@
+[project]
+name = "rwe-omop-pipeline"
+version = "0.1.0"
+description = "A reproducible Real-World-Data pipeline: synthetic EHR (Synthea) -> OMOP CDM (dbt) -> data quality + RWE analytics, orchestrated with Dagster on DuckDB (Snowflake-ready)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Charlie Holland" }]
+
+dependencies = [
+    # dbt + DuckDB warehouse
+    "dbt-core>=1.8,<1.10",
+    "dbt-duckdb>=1.8,<1.10",
+    "duckdb>=1.0,<1.4",
+    # Orchestration
+    "dagster>=1.9,<1.11",
+    "dagster-webserver>=1.9,<1.11",
+    "dagster-dbt>=0.25,<0.27",
+    # Analytics / RWE
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "lifelines>=0.30",
+    # Generative-AI structuring step
+    "anthropic>=0.40",
+    # Charts / export (also used to sanity-check figures locally)
+    "plotly>=5.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.7",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["rwe", "structuring", "orchestration"]
+
+[tool.dagster]
+module_name = "orchestration.definitions"
+code_location_name = "rwe_omop_pipeline"
+
+# dbt's Snowflake adapter is optional and only needed for the Snowflake target.
+# Install it with: uv pip install dbt-snowflake
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,344 @@
+{
+  "tables": [
+    "person",
+    "observation_period",
+    "visit_occurrence",
+    "visit_detail",
+    "condition_occurrence",
+    "drug_exposure",
+    "procedure_occurrence",
+    "measurement",
+    "observation",
+    "death",
+    "condition_era",
+    "drug_era",
+    "cost",
+    "payer_plan_period",
+    "provider",
+    "care_site",
+    "location",
+    "cdm_source",
+    "device_exposure"
+  ],
+  "categories": [
+    "completeness",
+    "conformance",
+    "plausibility"
+  ],
+  "matrix": {
+    "care_site": {
+      "completeness": {
+        "pass": 2,
+        "fail": 0,
+        "total": 2
+      },
+      "conformance": {
+        "pass": 16,
+        "fail": 0,
+        "total": 16
+      },
+      "plausibility": {
+        "pass": 3,
+        "fail": 0,
+        "total": 3
+      }
+    },
+    "condition_era": {
+      "completeness": {
+        "pass": 7,
+        "fail": 0,
+        "total": 7
+      },
+      "conformance": {
+        "pass": 16,
+        "fail": 0,
+        "total": 16
+      }
+    },
+    "condition_occurrence": {
+      "completeness": {
+        "pass": 10,
+        "fail": 0,
+        "total": 10
+      },
+      "conformance": {
+        "pass": 44,
+        "fail": 0,
+        "total": 44
+      },
+      "plausibility": {
+        "pass": 3,
+        "fail": 0,
+        "total": 3
+      }
+    },
+    "cost": {
+      "completeness": {
+        "pass": 5,
+        "fail": 0,
+        "total": 5
+      },
+      "conformance": {
+        "pass": 54,
+        "fail": 0,
+        "total": 54
+      },
+      "plausibility": {
+        "pass": 3,
+        "fail": 0,
+        "total": 3
+      }
+    },
+    "death": {
+      "completeness": {
+        "pass": 6,
+        "fail": 0,
+        "total": 6
+      },
+      "conformance": {
+        "pass": 20,
+        "fail": 0,
+        "total": 20
+      },
+      "plausibility": {
+        "pass": 1,
+        "fail": 0,
+        "total": 1
+      }
+    },
+    "device_exposure": {
+      "completeness": {
+        "pass": 11,
+        "fail": 0,
+        "total": 11
+      },
+      "conformance": {
+        "pass": 51,
+        "fail": 0,
+        "total": 51
+      },
+      "plausibility": {
+        "pass": 4,
+        "fail": 0,
+        "total": 4
+      }
+    },
+    "drug_exposure": {
+      "completeness": {
+        "pass": 11,
+        "fail": 0,
+        "total": 11
+      },
+      "conformance": {
+        "pass": 58,
+        "fail": 0,
+        "total": 58
+      },
+      "plausibility": {
+        "pass": 5,
+        "fail": 0,
+        "total": 5
+      }
+    },
+    "drug_era": {
+      "completeness": {
+        "pass": 7,
+        "fail": 0,
+        "total": 7
+      },
+      "conformance": {
+        "pass": 19,
+        "fail": 0,
+        "total": 19
+      }
+    },
+    "location": {
+      "completeness": {
+        "pass": 2,
+        "fail": 0,
+        "total": 2
+      },
+      "conformance": {
+        "pass": 27,
+        "fail": 0,
+        "total": 27
+      },
+      "plausibility": {
+        "pass": 8,
+        "fail": 0,
+        "total": 8
+      }
+    },
+    "measurement": {
+      "completeness": {
+        "pass": 11,
+        "fail": 0,
+        "total": 11
+      },
+      "conformance": {
+        "pass": 65,
+        "fail": 0,
+        "total": 65
+      },
+      "plausibility": {
+        "pass": 4,
+        "fail": 0,
+        "total": 4
+      }
+    },
+    "observation": {
+      "completeness": {
+        "pass": 10,
+        "fail": 0,
+        "total": 10
+      },
+      "conformance": {
+        "pass": 60,
+        "fail": 0,
+        "total": 60
+      },
+      "plausibility": {
+        "pass": 5,
+        "fail": 0,
+        "total": 5
+      }
+    },
+    "observation_period": {
+      "completeness": {
+        "pass": 7,
+        "fail": 0,
+        "total": 7
+      },
+      "conformance": {
+        "pass": 14,
+        "fail": 0,
+        "total": 14
+      }
+    },
+    "person": {
+      "completeness": {
+        "pass": 11,
+        "fail": 0,
+        "total": 11
+      },
+      "conformance": {
+        "pass": 53,
+        "fail": 0,
+        "total": 53
+      },
+      "plausibility": {
+        "pass": 4,
+        "fail": 0,
+        "total": 4
+      }
+    },
+    "procedure_occurrence": {
+      "completeness": {
+        "pass": 10,
+        "fail": 0,
+        "total": 10
+      },
+      "conformance": {
+        "pass": 44,
+        "fail": 0,
+        "total": 44
+      },
+      "plausibility": {
+        "pass": 2,
+        "fail": 0,
+        "total": 2
+      }
+    },
+    "provider": {
+      "completeness": {
+        "pass": 4,
+        "fail": 0,
+        "total": 4
+      },
+      "conformance": {
+        "pass": 35,
+        "fail": 0,
+        "total": 35
+      },
+      "plausibility": {
+        "pass": 6,
+        "fail": 0,
+        "total": 6
+      }
+    },
+    "visit_detail": {
+      "completeness": {
+        "pass": 13,
+        "fail": 0,
+        "total": 13
+      },
+      "conformance": {
+        "pass": 55,
+        "fail": 0,
+        "total": 55
+      },
+      "plausibility": {
+        "pass": 3,
+        "fail": 0,
+        "total": 3
+      }
+    },
+    "visit_occurrence": {
+      "completeness": {
+        "pass": 12,
+        "fail": 0,
+        "total": 12
+      },
+      "conformance": {
+        "pass": 49,
+        "fail": 0,
+        "total": 49
+      },
+      "plausibility": {
+        "pass": 3,
+        "fail": 0,
+        "total": 3
+      }
+    },
+    "cdm_source": {
+      "conformance": {
+        "pass": 24,
+        "fail": 0,
+        "total": 24
+      },
+      "plausibility": {
+        "pass": 7,
+        "fail": 0,
+        "total": 7
+      },
+      "completeness": {
+        "pass": 7,
+        "fail": 0,
+        "total": 7
+      }
+    },
+    "payer_plan_period": {
+      "conformance": {
+        "pass": 48,
+        "fail": 0,
+        "total": 48
+      },
+      "plausibility": {
+        "pass": 5,
+        "fail": 0,
+        "total": 5
+      },
+      "completeness": {
+        "pass": 5,
+        "fail": 0,
+        "total": 5
+      }
+    }
+  },
+  "totals": {
+    "pass": 969,
+    "fail": 0,
+    "total": 969
+  },
+  "pass_rate": 1.0
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "subtype": "NSCLC",
+    "regimen": "Cisplatin + Paclitaxel",
+    "outcome": "Alive (censored)",
+    "n": 21
+  },
+  {
+    "subtype": "NSCLC",
+    "regimen": "Cisplatin + Paclitaxel",
+    "outcome": "Died",
+    "n": 152
+  },
+  {
+    "subtype": "SCLC",
+    "regimen": "Cisplatin + Etoposide",
+    "outcome": "Alive (censored)",
+    "n": 2
+  },
+  {
+    "subtype": "SCLC",
+    "regimen": "Cisplatin + Etoposide",
+    "outcome": "Died",
+    "n": 30
+  }
+]

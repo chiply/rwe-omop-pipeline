@@ -1,0 +1,5 @@
+dbt-core>=1.11.10,<2
+pre-commit>=4.6.0
+black==24.8
+sqlfluff>=4.2.0
+sqlfluff-templater-dbt>=4.2.0

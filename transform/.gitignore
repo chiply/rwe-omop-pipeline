@@ -1,0 +1,15 @@
+dbt-env/
+.env
+.DS_Store
+*.log
+target/
+dbt_packages/
+logs/
+data/
+.Rdata
+.Rhistory
+*.duckdb
+.dbt/
+profiles.yml
+.vscode/mcp.json
+.cursor/mcp.json

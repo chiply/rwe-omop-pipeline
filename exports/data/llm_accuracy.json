@@ -1,0 +1,259 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "llm_available": true,
+  "n_candidates": 466,
+  "n_cases": 31,
+  "baseline_accuracy": {
+    "Condition": {
+      "n": 22,
+      "correct": 9,
+      "accuracy": 0.4091
+    },
+    "Drug": {
+      "n": 9,
+      "correct": 4,
+      "accuracy": 0.4444
+    },
+    "Overall": {
+      "n": 31,
+      "correct": 13,
+      "accuracy": 0.4194
+    }
+  },
+  "llm_accuracy": {
+    "Condition": {
+      "n": 22,
+      "correct": 22,
+      "accuracy": 1.0
+    },
+    "Drug": {
+      "n": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "Overall": {
+      "n": 31,
+      "correct": 31,
+      "accuracy": 1.0
+    }
+  },
+  "examples": [
+    {
+      "term": "high blood pressure",
+      "canonical": "Hypertension",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "htn",
+      "canonical": "Hypertension",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "hypertensoin",
+      "canonical": "Hypertension",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "borderline diabetes",
+      "canonical": "Prediabetes",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "pre-diabetic",
+      "canonical": "Prediabetes",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "obese, bmi over 30",
+      "canonical": "Body mass index 30+ - obesity (finding)",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "strep throat",
+      "canonical": "Streptococcal sore throat (disorder)",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "low red blood cell count",
+      "canonical": "Anemia (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "long-running sinus infection",
+      "canonical": "Chronic sinusitis (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "twisted my ankle",
+      "canonical": "Sprain of ankle",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "broken collarbone",
+      "canonical": "Fracture of clavicle",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "broken forearm",
+      "canonical": "Fracture of forearm",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "whiplash",
+      "canonical": "Whiplash injury to neck",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "ongoing lower back pain",
+      "canonical": "Chronic low back pain (finding)",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "panic attacks",
+      "canonical": "Severe anxiety (panic) (finding",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "ear infection",
+      "canonical": "Otitis media",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "chest cold",
+      "canonical": "Acute bronchitis (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "mild concussion, no blackout",
+      "canonical": "Concussion with no loss of consciousness",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "nsclc",
+      "canonical": "Non-small cell lung cancer (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "small cell lung ca",
+      "canonical": "Small cell carcinoma of lung (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "drinks too much alcohol",
+      "canonical": "Unhealthy alcohol drinking behavior (finding)",
+      "domain": "Condition",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "acute sore throat from a virus",
+      "canonical": "Acute viral pharyngitis (disorder)",
+      "domain": "Condition",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "tylenol 325",
+      "canonical": "Acetaminophen 325 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "baby aspirin 81mg",
+      "canonical": "Aspirin 81 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "augmentin 250",
+      "canonical": "Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "lisinopril bp pill 10mg",
+      "canonical": "lisinopril 10 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "hctz water pill 25mg",
+      "canonical": "Hydrochlorothiazide 25 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "motrin 200",
+      "canonical": "Ibuprofen 200 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": false,
+      "llm_correct": true
+    },
+    {
+      "term": "aleve 220",
+      "canonical": "Naproxen sodium 220 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "amox 500 antibiotic",
+      "canonical": "Amoxicillin 500 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": true,
+      "llm_correct": true
+    },
+    {
+      "term": "demerol 50mg pain pill",
+      "canonical": "Meperidine Hydrochloride 50 MG Oral Tablet",
+      "domain": "Drug",
+      "baseline_correct": false,
+      "llm_correct": true
+    }
+  ]
+}

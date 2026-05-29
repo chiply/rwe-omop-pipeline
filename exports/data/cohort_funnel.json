@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "Source population",
+    "n": 22841
+  },
+  {
+    "stage": "Suspected lung cancer",
+    "n": 205
+  },
+  {
+    "stage": "Confirmed lung cancer",
+    "n": 205
+  },
+  {
+    "stage": "Received systemic therapy",
+    "n": 205
+  },
+  {
+    "stage": "Analyzable cohort",
+    "n": 205
+  }
+]

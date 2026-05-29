@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: synthea_raw
+    description: >
+      Raw Synthea v3.0.0 CSV export for the at-scale population, loaded into DuckDB
+      by `rwe.load_raw`. The RWE analytics work off Synthea's own SNOMED / RxNorm
+      source codes (see the concept-set seeds), so the full OMOP standard vocabulary
+      is not required here.
+    schema: synthea_raw
+    tables:
+      - name: patients
+      - name: conditions
+      - name: medications
+      - name: encounters
+      - name: procedures
