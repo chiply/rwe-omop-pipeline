@@ -13,7 +13,7 @@ dependencies = [
     "dbt-duckdb>=1.8,<1.10",
     "duckdb>=1.0,<1.4",
     # Orchestration
-    "dagster>=1.9,<1.11",
+    "dagster>=1.9,<1.14",
     "dagster-webserver>=1.9,<1.11",
     "dagster-dbt>=0.25,<0.27",
     # Analytics / RWE
